@@ -14,7 +14,7 @@
     },
     {
       "name": "黑料资源网",
-      "url": "https://www.heiliaozyapi.com/api.php/provide/vod/"
+      "url": "https://heiliaozyapi.com/api.php/provide/vod/"
     },
     {
       "name": "大地资源",
@@ -38,11 +38,11 @@
     },
     {
       "name": "奶香香资源站",
-      "url": "https://Naixxzy.com/api.php/provide/vod/"
+      "url": "https://naixxzy.com/api.php/provide/vod/"
     },
     {
       "name": "ikun资源网",
-      "url": "https://ikunzyapi.com/api.php/provide/vod/"
+      "url": "https://ikunzyapi.com/api.php/seaxml/vod/"
     },
     {
       "name": "无水印资源网",
@@ -74,7 +74,7 @@
     },
     {
       "name": "吉吉资源采集接口，支持苹果/海洋/飞飞/赞片",
-      "url": "http://caiji.jjzyapi.com/api.php/seacms/vod/"
+      "url": "http://caiji.jjzyapi.com/api.php/provide/vod/"
     },
     {
       "name": "虎牙资源",
@@ -105,12 +105,24 @@
       "url": "https://api.zuidapi.com/api.php/provide/vod/"
     },
     {
+      "name": "OK资源",
+      "url": "http://api.okzyw.net/api.php/provide/vod/"
+    },
+    {
+      "name": "极速资源网",
+      "url": "https://jszyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "速播资源",
+      "url": "https://subocj.com/api.php/provide/vod/"
+    },
+    {
       "name": "量子资源网资源",
-      "url": "https://cj.lziapi.com/api.php/seacms/vod/"
+      "url": "https://cj.lziapi.com/api.php/providedown/vod/"
     },
     {
       "name": "360资源站",
-      "url": "https://360zyzz.com/api.php/provide/vod/"
+      "url": "https://360zyzz.com/api.php/seaxml/vod/"
     },
     {
       "name": "如意资源网",
@@ -147,6 +159,10 @@
     {
       "name": "红牛资源",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod/"
+    },
+    {
+      "name": "金鹰资源网苹果CMS",
+      "url": "https://jyzyapi.com/provide/vod/"
     },
     {
       "name": "优质资源库",
