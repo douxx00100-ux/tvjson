@@ -9,10 +9,6 @@
       "url": "https://f-1.cc/api.php/provide/vod/"
     },
     {
-      "name": "玉兔资源",
-      "url": "https://apiyutu.com/api.php/provide/vod/"
-    },
-    {
       "name": "黑料资源网",
       "url": "https://heiliaozyapi.com/api.php/provide/vod/"
     },
@@ -31,10 +27,6 @@
     {
       "name": "大地资源·4",
       "url": "https://dadiapi.com/feifei/"
-    },
-    {
-      "name": "奥斯卡资源API",
-      "url": "https://aosikazy.com/api.php/provide/vod/"
     },
     {
       "name": "奶香香资源站",
@@ -74,15 +66,11 @@
     },
     {
       "name": "吉吉资源采集接口，支持苹果/海洋/飞飞/赞片",
-      "url": "http://caiji.jjzyapi.com/api.php/provide/vod/"
+      "url": "http://caiji.jjzyapi.com/api.php/seacms/vod/"
     },
     {
       "name": "虎牙资源",
       "url": "https://www.huyaapi.com/api.php/provide/vod/"
-    },
-    {
-      "name": "光速资源站",
-      "url": "https://api.guangsuapi.com/api.php/provide/vod/"
     },
     {
       "name": "百度资源",
@@ -97,20 +85,16 @@
       "url": "https://caiji.maotaizy.cc/api.php/provide/vod/"
     },
     {
+      "name": "牛牛资源网",
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/"
+    },
+    {
       "name": "鸭鸭（丫丫）资源网",
       "url": "https://cj.yayazy.net/api.php/provide/vod/"
     },
     {
       "name": "最大资源网",
       "url": "https://api.zuidapi.com/api.php/provide/vod/"
-    },
-    {
-      "name": "OK资源",
-      "url": "http://api.okzyw.net/api.php/provide/vod/"
-    },
-    {
-      "name": "极速资源网",
-      "url": "https://jszyapi.com/api.php/provide/vod/"
     },
     {
       "name": "速播资源",
@@ -134,7 +118,7 @@
     },
     {
       "name": "暴风资源网",
-      "url": "https://bfzyapi.com/api.php/Seacms/vod/"
+      "url": "https://bfzyapi.com/api.php/provide/vod/"
     },
     {
       "name": "电影天堂采集综合资源接口",
@@ -147,10 +131,6 @@
     {
       "name": "U酷资源网",
       "url": "https://api.ukuapi88.com/api.php/provide/vod/"
-    },
-    {
-      "name": "豪华资源网",
-      "url": "https://hhzyapi.com/api.php/provide/vod/"
     },
     {
       "name": "新浪资源",
