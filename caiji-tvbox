@@ -25,6 +25,10 @@
       "url": "https://dadiapi.com/feifei/"
     },
     {
+      "name": "奥斯卡资源API",
+      "url": "https://aosikazy.com/api.php/provide/vod/"
+    },
+    {
       "name": "奶香香资源站",
       "url": "https://Naixxzy.com/api.php/provide/vod/"
     },
@@ -46,7 +50,7 @@
     },
     {
       "name": "ikun资源网",
-      "url": "https://ikunzyapi.com/api.php/provide/vod/at/xml/"
+      "url": "https://ikunzyapi.com/api.php/provide/vod"
     },
     {
       "name": "ikun资源网·xml",
@@ -59,18 +63,6 @@
     {
       "name": "云解析资源网",
       "url": "https://api.yparse.com/api/json"
-    },
-    {
-      "name": "厂长资源",
-      "url": "https://api.changzhang.tv/api.php/provide/vod/at/xml/"
-    },
-    {
-      "name": "厂长资源·xml",
-      "url": "https://api.changzhang.tv/api.php/seacms/vod/at/xml/"
-    },
-    {
-      "name": "厂长资源·2",
-      "url": "https://api.changzhang.tv/api.php/feifei/vod/at/xml/"
     },
     {
       "name": "大众资源",
@@ -94,7 +86,7 @@
     },
     {
       "name": "吉吉资源采集接口，支持苹果/海洋/飞飞/赞片",
-      "url": "http://caiji.jjzyapi.com/api.php/provide/vod/"
+      "url": "http://caiji.jjzyapi.com/api.php/provide/vod/at/xml/"
     },
     {
       "name": "吉吉资源采集接口，支持苹果/海洋/飞飞/赞片·xml",
@@ -103,6 +95,14 @@
     {
       "name": "虎牙资源",
       "url": "https://www.huyaapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "光速资源站",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "光速资源站·gsyun",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/from/gsyun/at/xmlsea/"
     },
     {
       "name": "巨量资源网采集接口，苹果/海洋/飞飞/赞片",
@@ -126,15 +126,15 @@
     },
     {
       "name": "最大资源网",
-      "url": "https://api.zuidapi.com/api.php/provide/vod/"
-    },
-    {
-      "name": "最大资源网·zuidam3u8",
       "url": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/at/xmlsea/"
     },
     {
+      "name": "最大资源网·2",
+      "url": "https://api.zuidapi.com/api.php/provide/vod/"
+    },
+    {
       "name": "360资源站",
-      "url": "https://360zyzz.com/api.php/provide/vod"
+      "url": "https://360zyzz.com/api.php/provide/vod/at/xml/"
     },
     {
       "name": "360资源站·xml",
@@ -142,11 +142,11 @@
     },
     {
       "name": "U酷资源网",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod/"
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/at/xmlsea/"
     },
     {
       "name": "如意资源网",
-      "url": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/"
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/"
     },
     {
       "name": "如意资源网·xml",
@@ -169,24 +169,24 @@
       "url": "https://bfzyapi.com/api.php/Seacms/vod/"
     },
     {
+      "name": "极速资源网",
+      "url": "https://jszyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "极速资源网·jsyun",
+      "url": "https://jszyapi.com/api.php/provide/vod/from/jsyun/at/xmlsea"
+    },
+    {
+      "name": "极速资源网·jsm3u8",
+      "url": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8/at/xml"
+    },
+    {
       "name": "电影天堂采集综合资源接口",
       "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/"
     },
     {
       "name": "电影天堂采集综合资源接口·xml",
       "url": "http://caiji.dyttzyapi.com/api.php/seacms/vod/at/xml/"
-    },
-    {
-      "name": "速播资源",
-      "url": "https://subocj.com/api.php/provide/vod"
-    },
-    {
-      "name": "速播资源·subyun",
-      "url": "https://subocj.com/api.php/provide/vod/from/subyun/at/xmlsea"
-    },
-    {
-      "name": "速播资源·subm3u8",
-      "url": "https://subocj.com/api.php/provide/vod/from/subm3u8/at/xml"
     },
     {
       "name": "量子资源网资源",
@@ -238,15 +238,15 @@
     },
     {
       "name": "爱奇艺资源站",
-      "url": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/?cms=1"
+      "url": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/"
     },
     {
       "name": "猫眼资源站",
-      "url": "https://api.maoyanapi.top/api.php/provide/vod"
+      "url": "https://api.maoyanapi.top/api.php/provide/vod/at/xml/"
     },
     {
       "name": "红牛资源",
-      "url": "https://www.hongniuzy2.com/api.php/provide/vod/at/xmlsea/"
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/at/xml/"
     },
     {
       "name": "红牛资源·hnyun",
@@ -254,6 +254,10 @@
     },
     {
       "name": "金鹰资源网苹果CMS",
+      "url": "https://jyzyapi.com/provide/vod/at/xmlsea/"
+    },
+    {
+      "name": "金鹰资源网苹果CMS·jinyingm3u8",
       "url": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/"
     }
   ]
