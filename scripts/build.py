@@ -27,12 +27,12 @@ def load_json(path, default=None):
 
 
 def score(cand, search_ok):
-    """选哪条地址：https > /vod 截断后的精简地址 > 能搜索 > 延迟低。"""
+    """选哪条地址：https > /vod 截断后的精简地址 > 能搜索 > 测速更快。"""
     return (
         1 if str(cand.get("api", "")).startswith("https://") else 0,
         1 if cand.get("short") else 0,
         1 if search_ok else 0,
-        -(cand.get("ms") or 9999),
+        -((cand.get("speed_ms") or cand.get("latency_ms") or cand.get("ms")) or 9999),
     )
 
 
@@ -93,7 +93,7 @@ def main():
             )[0]
             st.update({
                 "api": best["api"],
-                "latency_ms": best.get("ms"),
+                "latency_ms": best.get("speed_ms") or best.get("ms"),
                 "fingerprint": best.get("fingerprint"),
                 "search": best.get("search"),
                 "adult": bool(best.get("adult")),
@@ -187,7 +187,8 @@ def main():
                 s["mirror_of"] = keep_dom
                 mirrors.append((k, s))
 
-    final.sort(key=lambda x: (x[1].get("content") or "", -x[1].get("ok_count", 0), x[1]["name"]))
+    # 按实测延迟排序：快的在前，无延迟数据的排最后
+    final.sort(key=lambda x: (x[1].get("latency_ms") or 9999, x[1].get("content") or "", x[1]["name"]))
 
     # ---- 输出 caiji-tvbox ----
     def channel_tag(api):
@@ -284,8 +285,10 @@ def main():
         mark = icon or ("✅" if st.get("fail_streak", 0) == 0 else "❌")
         search = "✅" if st.get("search") is True else ("❌" if st.get("search") is False else "-")
         detail = f"[Link]({st['detail']})" if st.get("detail") else "-"
+        ms = st.get("latency_ms")
+        speed = f"{ms}ms" if ms else "-"
         return (f"| {mark} | {st['name']} | {detail} | "
-                f"[API]({st['api']}) | {search} | {st.get('ok_count', 0)} | "
+                f"[API]({st['api']}) | {speed} | {search} | {st.get('ok_count', 0)} | "
                 f"{st.get('fail_count', 0)} | {rate(st)} | {trend(st)} |")
 
     lines = [
@@ -301,8 +304,8 @@ def main():
         f"- 内容重复合并：{len(mirrors)}",
         f"- 成人内容源已跳过：{adult_skipped}",
         "",
-        "| 状态 | 资源名称 | 地址 | API | 搜索功能 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| 状态 | 资源名称 | 地址 | API | 延迟 | 搜索功能 | 成功次数 | 失败次数 | 成功率 | 最近7天趋势 |",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for key, st in final:
         lines.append(row(key, st, "✅" if st.get("fail_streak", 0) == 0 else "⚠️"))

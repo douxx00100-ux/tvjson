@@ -209,3 +209,20 @@ def probe(session, api_url, timeout=8, check_search=False):
     except Exception as e:  # noqa: BLE001
         res["error"] = type(e).__name__
     return res
+
+
+def speed_test(session, api_url, timeout=8, samples=3):
+    """测速：连打 samples 次 ac=list，取中位数（剔除单次抖动）。失败返回 None。"""
+    times = []
+    url = build_query_url(api_url, ac="list")
+    for _ in range(samples):
+        try:
+            _, _, ms = get_text(session, url, timeout)
+            if ms:
+                times.append(ms)
+        except Exception:  # noqa: BLE001
+            continue
+    if not times:
+        return None
+    times.sort()
+    return times[len(times) // 2]

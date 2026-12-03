@@ -6,7 +6,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import new_session, probe, shorten_vod, source_key  # noqa: E402
+from common import new_session, probe, shorten_vod, source_key, speed_test  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
@@ -84,6 +84,25 @@ def main():
             "candidates": cands,
             "alive": bool(alive),
         })
+
+    # ---- 独立测速阶段：只测连通的地址，低并发多次取样取中位数 ----
+    speed_tasks = [(k["key"], c["api"]) for k in out if k["alive"]
+                   for c in k["candidates"] if c["ok"]]
+    print(f"[check] 测速 {len(speed_tasks)} 个地址（每地址 3 次取样）")
+    speed = {}
+
+    def speed_work(item):
+        skey, api = item
+        return skey, api, speed_test(new_session(), api, timeout=timeout, samples=3)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futs = [pool.submit(speed_work, t) for t in speed_tasks]
+        for f in as_completed(futs):
+            skey, api, ms = f.result()
+            speed.setdefault(skey, {})[api] = ms
+    for k in out:
+        for c in k["candidates"]:
+            c["speed_ms"] = speed.get(k["key"], {}).get(c["api"])
 
     os.makedirs(DATA_DIR, exist_ok=True)
     path = os.path.join(DATA_DIR, "probe.json")
