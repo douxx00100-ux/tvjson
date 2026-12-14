@@ -4,7 +4,7 @@
    "name": "茅台资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/216.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -103,6 +103,12 @@
      "ok": true,
      "ms": 1180,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1187,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 体育 / 舞蹈 / 新闻",
@@ -116,20 +122,20 @@
    ],
    "listed": true,
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
-   "latency_ms": 1039,
-   "fingerprint": "36a1948489d3ccd7",
+   "latency_ms": 868,
+   "fingerprint": "f40c2fea6922f9f4",
    "search": false,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "maotaizy.cc/api.php/provide/art/": {
    "name": "茅台资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/216.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -226,6 +232,12 @@
      "ok": false,
      "ms": null,
      "err": "blocked/http200"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "blocked/http200"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 体育 / 舞蹈 / 新闻",
@@ -235,13 +247,13 @@
    "listed": true,
    "api": "https://caiji.maotaizy.cc/api.php/provide/art/",
    "last_error": "blocked/http200",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "rycjapi.com#vod": {
    "name": "如意资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/205.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -340,6 +352,12 @@
      "ok": true,
      "ms": 1789,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1305,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -353,19 +371,19 @@
    ],
    "listed": true,
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-   "latency_ms": 720,
-   "fingerprint": "8d95d6f8156f360b",
+   "latency_ms": 814,
+   "fingerprint": "efc50818762de7bd",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "lziapi.com"
   },
   "xyezy.com#vod": {
    "name": "星夜资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/254.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -464,6 +482,12 @@
      "ok": true,
      "ms": 963,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 679,
+     "err": ""
     }
    ],
    "content": "其他",
@@ -477,12 +501,12 @@
    ],
    "listed": true,
    "api": "https://xyezy.com/api.php/provide/vod/",
-   "latency_ms": 606,
-   "fingerprint": "f39abe2f51302357",
+   "latency_ms": 640,
+   "fingerprint": "104ce55df6374509",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "f-1.cc#vod": {
    "name": "看看资源影视采集接口大全",
@@ -538,7 +562,7 @@
    "name": "新芒果资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/251.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 1,
    "fail_streak": 0,
    "history": [
@@ -637,6 +661,12 @@
      "ok": true,
      "ms": 261,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 242,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -649,18 +679,18 @@
    ],
    "listed": true,
    "api": "https://caiji.mgzyapi.com/api.php/provide/vod/",
-   "latency_ms": 127,
-   "fingerprint": "3fa9c276316abc31",
+   "latency_ms": 121,
+   "fingerprint": "62968481192f4211",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "juliang.live#vod": {
    "name": "巨量资源网采集接口，苹果/海洋/飞飞/赞片",
    "detail": "https://www.yszzq.com/ziyuan/api/250.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -759,6 +789,12 @@
      "ok": true,
      "ms": 777,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1156,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频 / 其他",
@@ -771,18 +807,18 @@
    ],
    "listed": true,
    "api": "https://api.juliang.live/api/provide/vod/",
-   "latency_ms": 698,
-   "fingerprint": "629677ded35097d4",
+   "latency_ms": 1122,
+   "fingerprint": "ca55b2fbab90ae76",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "heiliaozyapi.com#vod": {
    "name": "黑料资源网采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/233.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -881,6 +917,12 @@
      "ok": true,
      "ms": 642,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 709,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -894,20 +936,20 @@
    ],
    "listed": true,
    "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
-   "latency_ms": 579,
-   "fingerprint": "07c40f378f5fd5e6",
+   "latency_ms": 697,
+   "fingerprint": "3be52c764b48efd6",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "heiliaozyapi.com/api.php/provide/art/": {
    "name": "黑料资源网采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/233.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -1004,6 +1046,12 @@
      "ok": false,
      "ms": null,
      "err": "too_few_items:0"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "too_few_items:0"
     }
    ],
    "content": "小说 / 其他",
@@ -1013,13 +1061,13 @@
    "listed": true,
    "api": "https://heiliaozyapi.com/api.php/provide/art/",
    "last_error": "too_few_items:0",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "hongniuzy2.com#vod": {
    "name": "红牛资源采集地址",
    "detail": "https://www.yszzq.com/ziyuan/api/119.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1118,6 +1166,12 @@
      "ok": true,
      "ms": 87,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 131,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -1131,19 +1185,19 @@
    ],
    "listed": true,
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "latency_ms": 40,
-   "fingerprint": "78a70c9c8805e3ba",
+   "latency_ms": 45,
+   "fingerprint": "61c6f1f96a1d97cc",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "guangsuapi.com"
   },
   "guangsuapi.com#vod": {
    "name": "光速资源站采集接口地址",
    "detail": "https://www.yszzq.com/ziyuan/api/135.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1242,6 +1296,12 @@
      "ok": true,
      "ms": 96,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 104,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频 / 其他",
@@ -1255,19 +1315,19 @@
    ],
    "listed": true,
    "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-   "latency_ms": 45,
-   "fingerprint": "a156de3c84a8e742",
+   "latency_ms": 47,
+   "fingerprint": "9c8192e4eaecc078",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "hhzyapi.com"
   },
   "jyzyapi.com#vod": {
    "name": "金鹰资源网苹果CMS采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/138.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1366,6 +1426,12 @@
      "ok": true,
      "ms": 88,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 103,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -1379,19 +1445,19 @@
    ],
    "listed": true,
    "api": "https://jyzyapi.com/provide/vod/",
-   "latency_ms": 39,
-   "fingerprint": "55b2bc3d8b133dd5",
+   "latency_ms": 54,
+   "fingerprint": "36c1b3d5ff0eb377",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
-   "mirror_of": "subocj.com"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
+   "mirror_of": "hhzyapi.com"
   },
   "xinlangapi.com#vod": {
    "name": "新浪资源采集网采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/140.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1490,6 +1556,12 @@
      "ok": true,
      "ms": 230,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 205,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -1503,19 +1575,19 @@
    ],
    "listed": true,
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-   "latency_ms": 219,
-   "fingerprint": "55b2bc3d8b133dd5",
+   "latency_ms": 230,
+   "fingerprint": "1e48f7fdfaebe179",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "jyzyapi.com"
   },
   "subocj.com#vod": {
    "name": "速播资源采集规则地址",
    "detail": "https://www.yszzq.com/ziyuan/api/156.html",
    "first_seen": "2026-11-21",
-   "ok_count": 19,
+   "ok_count": 20,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1614,6 +1686,12 @@
      "ok": true,
      "ms": 743,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 126,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -1625,19 +1703,19 @@
    ],
    "listed": true,
    "api": "https://subocj.com/api.php/provide/vod/",
-   "latency_ms": 41,
-   "fingerprint": "144e81ebbdf9b474",
+   "latency_ms": 58,
+   "fingerprint": "20d4f7dcfe22f12e",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "hongniuzy2.com"
   },
   "hhzyapi.com#vod": {
    "name": "豪华资源网采集接口地址",
    "detail": "https://www.yszzq.com/ziyuan/api/180.html",
    "first_seen": "2026-11-21",
-   "ok_count": 19,
+   "ok_count": 20,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1736,6 +1814,12 @@
      "ok": true,
      "ms": 262,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 99,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -1749,19 +1833,19 @@
    ],
    "listed": true,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "latency_ms": 44,
-   "fingerprint": "55b2bc3d8b133dd5",
+   "latency_ms": 53,
+   "fingerprint": "36c1b3d5ff0eb377",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "jyzyapi.com"
   },
   "huyaapi.com#vod": {
    "name": "虎牙资源采集网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/230.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1860,6 +1944,12 @@
      "ok": true,
      "ms": 585,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 105,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频",
@@ -1872,19 +1962,19 @@
    ],
    "listed": true,
    "api": "https://www.huyaapi.com/api.php/provide/vod/",
-   "latency_ms": 44,
-   "fingerprint": "7ed36a53014bda72",
+   "latency_ms": 52,
+   "fingerprint": "aa693ce611bb9c8a",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "hongniuzy2.com"
   },
   "iqiyizyapi.com#vod": {
    "name": "爱奇艺资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/220.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -1983,6 +2073,12 @@
      "ok": true,
      "ms": 1120,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 956,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -1996,20 +2092,20 @@
    ],
    "listed": true,
    "api": "https://www.iqiyizyapi.com/api.php/provide/vod/",
-   "latency_ms": 490,
-   "fingerprint": "745aff525ac0553f",
+   "latency_ms": 499,
+   "fingerprint": "7e87c1635ac337cf",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "dbzy5.com#vod": {
    "name": "豆瓣资源采集站采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/207.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 18,
-   "fail_streak": 16,
+   "fail_count": 19,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -2103,6 +2199,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "ConnectionError"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "ConnectionError"
@@ -2120,15 +2222,15 @@
    "listed": true,
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/josn/",
    "last_error": "ConnectionError",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "dbzy5.com/api.php/provide/art/": {
    "name": "豆瓣资源采集站采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/207.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -2225,6 +2327,12 @@
      "ok": false,
      "ms": null,
      "err": "ConnectionError"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "ConnectionError"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 短视频 / 新闻",
@@ -2234,13 +2342,13 @@
    "listed": true,
    "api": "https://caiji.dbzy5.com/api.php/provide/art/",
    "last_error": "ConnectionError",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "naixxzy.com#vod": {
    "name": "奶香香资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/185.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -2339,6 +2447,12 @@
      "ok": true,
      "ms": 354,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 521,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -2350,19 +2464,19 @@
     "爱影cms"
    ],
    "listed": true,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
-   "latency_ms": 242,
-   "fingerprint": "3f46da558e14e423",
+   "api": "https://Naixxzy.com/api.php/provide/vod/",
+   "latency_ms": 312,
+   "fingerprint": "923425b3e4c60a01",
    "search": false,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "mdzyapi.com#vod": {
    "name": "魔都动漫资源采集网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/181.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -2461,6 +2575,12 @@
      "ok": true,
      "ms": 196,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 152,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -2475,19 +2595,19 @@
    ],
    "listed": true,
    "api": "https://www.mdzyapi.com/api.php/provide/vod/?cms=1",
-   "latency_ms": 312,
-   "fingerprint": "53e4e3c5b32ca53f",
+   "latency_ms": 122,
+   "fingerprint": "07fd6d3349d3d7c7",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "iqiyizyapi.com"
   },
   "aosikazy.com#vod": {
    "name": "奥斯卡资源API采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/155.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -2586,6 +2706,12 @@
      "ok": true,
      "ms": 404,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1181,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -2597,12 +2723,12 @@
    ],
    "listed": true,
    "api": "https://aosikazy.com/api.php/provide/vod/",
-   "latency_ms": 156,
-   "fingerprint": "4e978096c3d498a0",
+   "latency_ms": 916,
+   "fingerprint": "9856b81106f0bf71",
    "search": false,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "naixxzy.com"
   },
   "asoikazy.com#vod": {
@@ -2610,8 +2736,8 @@
    "detail": "https://www.yszzq.com/ziyuan/api/155.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -2708,6 +2834,12 @@
      "ok": false,
      "ms": null,
      "err": "ConnectionError"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "ConnectionError"
     }
    ],
    "content": "小说 / 其他",
@@ -2717,13 +2849,13 @@
    "listed": true,
    "api": "https://asoikazy.com/api.php/provide/vod/at/xml",
    "last_error": "ConnectionError",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "apiyutu.com#vod": {
    "name": "玉兔资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/169.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 1,
    "fail_streak": 0,
    "history": [
@@ -2822,6 +2954,12 @@
      "ok": true,
      "ms": 139,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1061,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -2832,13 +2970,13 @@
     "API接口"
    ],
    "listed": true,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "latency_ms": 103,
-   "fingerprint": "51f3cd12ed07ae4a",
+   "api": "https://apiyutu.com/api.php/Seacms/vod/",
+   "latency_ms": 98,
+   "fingerprint": "54b30a5577b0753b",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "last_error": "ReadTimeout"
   },
   "apiyutu.com/inc/feifei34/": {
@@ -2846,8 +2984,8 @@
    "detail": "https://www.yszzq.com/ziyuan/api/169.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -2944,6 +3082,12 @@
      "ok": false,
      "ms": null,
      "err": "too_few_items:0"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "too_few_items:0"
     }
    ],
    "content": "小说 / 其他",
@@ -2953,13 +3097,13 @@
    "listed": true,
    "api": "https://ff.apiyutu.com/inc/feifei34/",
    "last_error": "too_few_items:0",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "ikunzyapi.com#vod": {
    "name": "ikun资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/188.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3058,6 +3202,12 @@
      "ok": true,
      "ms": 131,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 101,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 小说",
@@ -3072,18 +3222,18 @@
    ],
    "listed": true,
    "api": "https://ikunzyapi.com/api.php/seaxml/vod/",
-   "latency_ms": 43,
-   "fingerprint": "3769baf07fe9ab2d",
+   "latency_ms": 57,
+   "fingerprint": "d771b122786e215c",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "changzhang.tv#vod": {
    "name": "厂长资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/252.html",
    "first_seen": "2026-11-21",
-   "ok_count": 19,
+   "ok_count": 20,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3182,6 +3332,12 @@
      "ok": true,
      "ms": 1320,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 435,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -3195,18 +3351,18 @@
    ],
    "listed": true,
    "api": "https://api.changzhang.tv/api.php/provide/vod/",
-   "latency_ms": 43,
-   "fingerprint": "369e56da4362e09a",
+   "latency_ms": 57,
+   "fingerprint": "1d26145e90aa3b69",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "dzzyapi.com#vod": {
    "name": "大众资源采集接口大全",
    "detail": "https://www.yszzq.com/ziyuan/api/247.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3305,6 +3461,12 @@
      "ok": true,
      "ms": 137,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 138,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -3317,18 +3479,18 @@
    ],
    "listed": true,
    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-   "latency_ms": 74,
+   "latency_ms": 56,
    "fingerprint": "4545995f8a31bd97",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "xgzyapi.com#vod": {
    "name": "西瓜资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/244.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3427,6 +3589,12 @@
      "ok": true,
      "ms": 354,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 406,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -3439,19 +3607,19 @@
     "API接口"
    ],
    "listed": true,
-   "api": "https://caiji.xgzyapi.com/api.php/provide/vod/",
-   "latency_ms": 98,
-   "fingerprint": "8361ba4d0713af9a",
+   "api": "https://caiji.xgzyapi.com/api.php/seacms/vod/",
+   "latency_ms": 87,
+   "fingerprint": "fd40c7afdd7b1eab",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "wsyzy.net#vod": {
    "name": "无水印资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/243.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3550,6 +3718,12 @@
      "ok": true,
      "ms": 288,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 195,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 短视频",
@@ -3560,19 +3734,19 @@
    ],
    "listed": true,
    "api": "https://api.wsyzy.net/api.php/provide/vod/",
-   "latency_ms": 168,
-   "fingerprint": "21f27cd9423fb6e4",
+   "latency_ms": 149,
+   "fingerprint": "afbcb53753ab2b05",
    "search": false,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "yayazy.net"
   },
   "yparse.com/api/json/": {
    "name": "云解析资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/238.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3671,6 +3845,12 @@
      "ok": true,
      "ms": 1145,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1123,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -3679,18 +3859,18 @@
    ],
    "listed": true,
    "api": "https://api.yparse.com/api/json",
-   "latency_ms": 1174,
+   "latency_ms": 1024,
    "fingerprint": "c8f234a6c7fe0030",
    "search": false,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "maoyanapi.top#vod": {
    "name": "猫眼资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/224.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 1,
    "fail_streak": 0,
    "history": [
@@ -3789,6 +3969,12 @@
      "ok": true,
      "ms": 924,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 545,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -3801,18 +3987,18 @@
    ],
    "listed": true,
    "api": "https://api.maoyanapi.top/api.php/provide/vod/",
-   "latency_ms": 546,
-   "fingerprint": "4c1e07de35991855",
+   "latency_ms": 530,
+   "fingerprint": "19dba89cb8b67881",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "yzzy-api.com/inc/ldg_api_all.php/": {
    "name": "优质资源库采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/149.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -3911,6 +4097,12 @@
      "ok": true,
      "ms": 369,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 463,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -3919,18 +4111,18 @@
    ],
    "listed": true,
    "api": "https://api.yzzy-api.com/inc/ldg_api_all.php",
-   "latency_ms": 290,
-   "fingerprint": "13c96b3998ba6b49",
+   "latency_ms": 233,
+   "fingerprint": "42ab2356fca63a20",
    "search": true,
-   "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "adult": true,
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "yzzy-api.com/inc/api_mac10_all.php/": {
    "name": "优质资源库采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/149.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -4029,6 +4221,12 @@
      "ok": true,
      "ms": 170,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 299,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -4037,20 +4235,20 @@
    ],
    "listed": true,
    "api": "https://api.yzzy-api.com/inc/api_mac10_all.php",
-   "latency_ms": 287,
-   "fingerprint": "13c96b3998ba6b49",
+   "latency_ms": 317,
+   "fingerprint": "42ab2356fca63a20",
    "search": true,
-   "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "adult": true,
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "yzzy-api.com/inc/feifei3_all/": {
    "name": "优质资源库采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/149.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -4147,6 +4345,12 @@
      "ok": false,
      "ms": null,
      "err": "too_few_items:0"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "too_few_items:0"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -4156,13 +4360,13 @@
    "listed": true,
    "api": "https://api.yzzy-api.com/inc/feifei3_all/",
    "last_error": "too_few_items:0",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "yzzy-api.com/inc/api.php/": {
    "name": "优质资源库采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/149.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -4261,6 +4465,12 @@
      "ok": true,
      "ms": 252,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 314,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -4269,18 +4479,18 @@
    ],
    "listed": true,
    "api": "https://api.yzzy-api.com/inc/api.php",
-   "latency_ms": 448,
-   "fingerprint": "13c96b3998ba6b49",
+   "latency_ms": 426,
+   "fingerprint": "42ab2356fca63a20",
    "search": true,
-   "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "adult": true,
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "yzzy-api.com/inc/apijson.php/": {
    "name": "优质资源库采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/149.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -4379,6 +4589,12 @@
      "ok": true,
      "ms": 605,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 529,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -4387,18 +4603,18 @@
    ],
    "listed": true,
    "api": "https://api.yzzy-api.com/inc/apijson.php",
-   "latency_ms": 280,
-   "fingerprint": "13c96b3998ba6b49",
+   "latency_ms": 529,
+   "fingerprint": "42ab2356fca63a20",
    "search": true,
-   "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "adult": true,
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "okzyw.net#vod": {
    "name": "OK资源采集网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/235.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -4497,6 +4713,12 @@
      "ok": true,
      "ms": 220,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 159,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 直播 / 其他",
@@ -4505,19 +4727,19 @@
    ],
    "listed": true,
    "api": "http://api.okzyw.net/api.php/provide/vod/",
-   "latency_ms": 133,
-   "fingerprint": "98220a3929c61aa5",
+   "latency_ms": 144,
+   "fingerprint": "1246aada65a6e575",
    "search": false,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
-   "mirror_of": "zuidapi.com"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
+   "mirror_of": "niuniuzy.me"
   },
   "ukuapi88.com#vod": {
    "name": "U酷资源网采集地址",
    "detail": "https://www.yszzq.com/ziyuan/api/127.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -4616,6 +4838,12 @@
      "ok": true,
      "ms": 201,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 112,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -4630,20 +4858,20 @@
    ],
    "listed": true,
    "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "latency_ms": 79,
-   "fingerprint": "02cbbf3cb6c07e66",
+   "latency_ms": 60,
+   "fingerprint": "606de9d6cc7d0440",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "ukuapi88.com/api.php/provide/art/": {
    "name": "U酷资源网采集地址",
    "detail": "https://www.yszzq.com/ziyuan/api/127.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -4740,6 +4968,12 @@
      "ok": false,
      "ms": null,
      "err": "too_few_items:0"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "too_few_items:0"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -4749,13 +4983,13 @@
    "listed": true,
    "api": "https://api.ukuapi88.com/api.php/provide/art/",
    "last_error": "too_few_items:0",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "lziapi.com#vod": {
    "name": "量子资源网资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/142.html",
    "first_seen": "2026-11-21",
-   "ok_count": 19,
+   "ok_count": 20,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -4854,6 +5088,12 @@
      "ok": true,
      "ms": 1238,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1012,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -4868,20 +5108,20 @@
    ],
    "listed": true,
    "api": "https://cj.lziapi.com/api.php/providedown/vod/",
-   "latency_ms": 584,
-   "fingerprint": "c51e831706e52d0c",
+   "latency_ms": 671,
+   "fingerprint": "8cac61b68171049e",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "lziapi.com/api.php/provide/art/": {
    "name": "量子资源网资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/142.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -4975,6 +5215,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "too_few_items:0"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "too_few_items:0"
@@ -4987,15 +5233,15 @@
    "listed": true,
    "api": "https://cj.lziapi.com/api.php/provide/art/",
    "last_error": "too_few_items:0",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "lziapi.com/api.php/provide/actor/": {
    "name": "量子资源网资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/142.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -5092,6 +5338,12 @@
      "ok": false,
      "ms": null,
      "err": "too_few_items:0"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "too_few_items:0"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -5101,13 +5353,13 @@
    "listed": true,
    "api": "https://cj.lziapi.com/api.php/provide/actor/",
    "last_error": "too_few_items:0",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "zuidapi.com#vod": {
    "name": "最大资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/236.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 1,
    "fail_streak": 0,
    "history": [
@@ -5206,6 +5458,12 @@
      "ok": true,
      "ms": 98,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 111,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 直播 / 其他",
@@ -5220,18 +5478,18 @@
    ],
    "listed": true,
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
-   "latency_ms": 41,
-   "fingerprint": "98220a3929c61aa5",
+   "latency_ms": 49,
+   "fingerprint": "b462b0bfd61e8acc",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "tyyszyapi.com#vod": {
    "name": "天涯影视资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/221.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -5330,6 +5588,12 @@
      "ok": true,
      "ms": 255,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 208,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频 / 其他",
@@ -5344,18 +5608,18 @@
    ],
    "listed": true,
    "api": "https://tyyszyapi.com/api.php/provide/vod/",
-   "latency_ms": 143,
-   "fingerprint": "854917311c81f7b6",
+   "latency_ms": 168,
+   "fingerprint": "0f26d99094fe9fa1",
    "search": false,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "dyttzyapi.com#vod": {
    "name": "电影天堂采集综合资源接口",
    "detail": "https://www.yszzq.com/ziyuan/api/218.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -5454,6 +5718,12 @@
      "ok": true,
      "ms": 302,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 456,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -5466,20 +5736,20 @@
     "API接口"
    ],
    "listed": true,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
-   "latency_ms": 74,
-   "fingerprint": "eb90e0858c33f9b2",
+   "api": "http://caiji.dyttzyapi.com/api.php/seacms/vod/",
+   "latency_ms": 61,
+   "fingerprint": "acf1ffdc31a9b3a9",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "rycjapi.com"
   },
   "apibdzy.com#vod": {
    "name": "百度资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/123.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -5578,6 +5848,12 @@
      "ok": true,
      "ms": 187,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 174,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 体育 / 短视频 / 其他",
@@ -5590,18 +5866,18 @@
    ],
    "listed": true,
    "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "latency_ms": 143,
-   "fingerprint": "d2abfbfa648b5952",
+   "latency_ms": 118,
+   "fingerprint": "47a5bf6e875fa2e7",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "yayazy.net#vod": {
    "name": "鸭鸭（丫丫）资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/176.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -5700,6 +5976,12 @@
      "ok": true,
      "ms": 247,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 188,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 其他",
@@ -5710,18 +5992,18 @@
    "listed": true,
    "api": "https://cj.yayazy.net/api.php/provide/vod/",
    "latency_ms": 146,
-   "fingerprint": "98220a3929c61aa5",
+   "fingerprint": "7c7776dd9010ca5d",
    "search": false,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "zuidapi.com"
   },
   "niuniuzy.me#vod": {
    "name": "牛牛资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/237.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -5820,6 +6102,12 @@
      "ok": true,
      "ms": 214,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 175,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 小说 / 体育 / 其他",
@@ -5828,19 +6116,19 @@
    ],
    "listed": true,
    "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-   "latency_ms": 154,
-   "fingerprint": "98220a3929c61aa5",
+   "latency_ms": 137,
+   "fingerprint": "1246aada65a6e575",
    "search": false,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "zuidapi.com"
   },
   "360zyzz.com#vod": {
    "name": "360资源站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/166.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -5939,6 +6227,12 @@
      "ok": true,
      "ms": 213,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 211,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -5951,18 +6245,18 @@
    ],
    "listed": true,
    "api": "https://360zyzz.com/api.php/provide/vod/",
-   "latency_ms": 148,
-   "fingerprint": "a1ffd7fa3f83063d",
+   "latency_ms": 194,
+   "fingerprint": "cd2973fb0b39153e",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "jszyapi.com#vod": {
    "name": "极速资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/183.html",
    "first_seen": "2026-11-21",
-   "ok_count": 19,
+   "ok_count": 20,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -6061,6 +6355,12 @@
      "ok": true,
      "ms": 200,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 166,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -6074,19 +6374,19 @@
    ],
    "listed": true,
    "api": "https://jszyapi.com/api.php/provide/vod/",
-   "latency_ms": 40,
-   "fingerprint": "71a0353bce514976",
+   "latency_ms": 49,
+   "fingerprint": "4362e4704551d8d6",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13",
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14",
    "mirror_of": "hongniuzy2.com"
   },
   "bfzyapi.com#vod": {
    "name": "暴风资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/184.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -6185,6 +6485,12 @@
      "ok": true,
      "ms": 417,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 105,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -6198,20 +6504,20 @@
    ],
    "listed": true,
    "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "latency_ms": 35,
-   "fingerprint": "486785273da863a0",
+   "latency_ms": 57,
+   "fingerprint": "f39986a4fff1fbad",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "bfzyapi.com/api.php/provide/art/": {
    "name": "暴风资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/184.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -6305,6 +6611,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "ReadTimeout"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "ReadTimeout"
@@ -6317,15 +6629,15 @@
    "listed": true,
    "api": "https://news.bfzyapi.com/api.php/provide/art/",
    "last_error": "ReadTimeout",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "bfzyapi.com/api.php/provide/actor/": {
    "name": "暴风资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/184.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -6422,6 +6734,12 @@
      "ok": false,
      "ms": null,
      "err": "ReadTimeout"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "ReadTimeout"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -6431,13 +6749,13 @@
    "listed": true,
    "api": "http://news.bfzyapi.com/api.php/provide/actor/",
    "last_error": "ReadTimeout",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "dadiapi.com/api.php/": {
    "name": "大地资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/147.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -6536,6 +6854,12 @@
      "ok": true,
      "ms": 923,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 842,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -6545,18 +6869,18 @@
    ],
    "listed": true,
    "api": "https://dadiapi.com/api.php",
-   "latency_ms": 850,
-   "fingerprint": "c3c582e6d45c9aef",
+   "latency_ms": 848,
+   "fingerprint": "7f0f936912a2b3e0",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "dadiapi.com#vod": {
    "name": "大地资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/147.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -6655,6 +6979,12 @@
      "ok": true,
      "ms": 908,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 829,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -6663,18 +6993,18 @@
    ],
    "listed": true,
    "api": "https://dadiapi.com/api.php/provide/vod/",
-   "latency_ms": 828,
-   "fingerprint": "c3c582e6d45c9aef",
+   "latency_ms": 804,
+   "fingerprint": "7f0f936912a2b3e0",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "dadiapi.com/sea_api.php/": {
    "name": "大地资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/147.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -6773,6 +7103,12 @@
      "ok": true,
      "ms": 825,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 825,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -6781,18 +7117,18 @@
    ],
    "listed": true,
    "api": "https://dadiapi.com/sea_api.php",
-   "latency_ms": 871,
-   "fingerprint": "c3c582e6d45c9aef",
+   "latency_ms": 813,
+   "fingerprint": "7f0f936912a2b3e0",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "dadiapi.com/feifei/": {
    "name": "大地资源采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/147.html",
    "first_seen": "2026-11-21",
-   "ok_count": 17,
+   "ok_count": 18,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -6891,6 +7227,12 @@
      "ok": true,
      "ms": 923,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 870,
+     "err": ""
     }
    ],
    "content": "小说 / 其他",
@@ -6899,18 +7241,18 @@
    ],
    "listed": true,
    "api": "https://dadiapi.com/feifei/",
-   "latency_ms": 907,
-   "fingerprint": "c3c582e6d45c9aef",
+   "latency_ms": 847,
+   "fingerprint": "7f0f936912a2b3e0",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "ffzyapi.com#vod": {
    "name": "非凡资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/186.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -7009,6 +7351,12 @@
      "ok": true,
      "ms": 1724,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1156,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -7021,20 +7369,20 @@
    ],
    "listed": true,
    "api": "http://api.ffzyapi.com/api.php/seacms/vod/",
-   "latency_ms": 82,
-   "fingerprint": "fb9d5471542060fc",
+   "latency_ms": 341,
+   "fingerprint": "f7f5f4d389beca2d",
    "search": true,
-   "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "adult": true,
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "qilinzyz.com#vod": {
    "name": "麒麟资源站全站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/192.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7128,6 +7476,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "blocked/http200"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "blocked/http200"
@@ -7146,15 +7500,15 @@
    "listed": true,
    "api": "http://www.qilinzyz.com/api.php/provide/vod/",
    "last_error": "blocked/http200",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "qilinzyz.com/api.php/provide/art/": {
    "name": "麒麟资源站全站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/192.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7248,6 +7602,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "blocked/http200"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "blocked/http200"
@@ -7260,15 +7620,15 @@
    "listed": true,
    "api": "https://www.qilinzyz.com/api.php/provide/art/",
    "last_error": "blocked/http200",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "qilinzyz.com/api.php/provide/actor/": {
    "name": "麒麟资源站全站采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/192.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7365,6 +7725,12 @@
      "ok": false,
      "ms": null,
      "err": "blocked/http200"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "blocked/http200"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -7374,13 +7740,13 @@
    "listed": true,
    "api": "http://www.qilinzyz.com/api.php/provide/actor/",
    "last_error": "blocked/http200",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "wujinapi.me#vod": {
    "name": "无尽资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/195.html",
    "first_seen": "2026-11-21",
-   "ok_count": 18,
+   "ok_count": 19,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -7479,6 +7845,12 @@
      "ok": true,
      "ms": 143,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 81,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -7491,20 +7863,20 @@
    ],
    "listed": true,
    "api": "https://api.wujinapi.me/api.php/provide/vod/",
-   "latency_ms": 34,
-   "fingerprint": "7f7ae6c879a3d93d",
+   "latency_ms": 55,
+   "fingerprint": "6b4aba45cb8e642f",
    "search": true,
    "adult": true,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "itono.cn/inc/api.php/": {
    "name": "1717云资源网采集api",
    "detail": "https://www.yszzq.com/ziyuan/api/112.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7601,6 +7973,12 @@
      "ok": false,
      "ms": null,
      "err": "ConnectionError"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "ConnectionError"
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺 / 短视频",
@@ -7610,15 +7988,15 @@
    "listed": true,
    "api": "http://zy.itono.cn/inc/api.php",
    "last_error": "ConnectionError",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "yueai55.cc#vod": {
    "name": "全站资源网采集接口分享",
    "detail": "https://www.yszzq.com/ziyuan/api/162.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7712,6 +8090,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "ConnectionError"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "ConnectionError"
@@ -7724,15 +8108,15 @@
    "listed": true,
    "api": "https://caiji.yueai55.cc:2277/yuelove.php/provide/vod/",
    "last_error": "ConnectionError",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "99reapi.com#vod": {
    "name": "久久热资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/165.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7826,6 +8210,12 @@
     },
     {
      "d": "2026-12-13",
+     "ok": false,
+     "ms": null,
+     "err": "ConnectionError"
+    },
+    {
+     "d": "2026-12-14",
      "ok": false,
      "ms": null,
      "err": "ConnectionError"
@@ -7838,15 +8228,15 @@
    "listed": true,
    "api": "https://99reapi.com/api.php/provide/vod/at/xml",
    "last_error": "ConnectionError",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "jipinzyapi.com#vod": {
    "name": "极品资源网采集接口",
    "detail": "https://www.yszzq.com/ziyuan/api/202.html",
    "first_seen": "2026-11-21",
    "ok_count": 0,
-   "fail_count": 17,
-   "fail_streak": 16,
+   "fail_count": 18,
+   "fail_streak": 17,
    "history": [
     {
      "d": "2026-11-21",
@@ -7943,6 +8333,12 @@
      "ok": false,
      "ms": null,
      "err": "blocked/http404"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "blocked/http404"
     }
    ],
    "content": "电影 / 其他",
@@ -7952,13 +8348,13 @@
    "listed": true,
    "api": "https://jipinzyapi.com/api.php/provide/vod/at/xml",
    "last_error": "blocked/http404",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "jjzyapi.com#vod": {
    "name": "吉吉资源采集接口，支持苹果/海洋/飞飞/赞片",
    "detail": "https://www.yszzq.com/ziyuan/api/255.html",
    "first_seen": "2026-11-28",
-   "ok_count": 16,
+   "ok_count": 17,
    "fail_count": 0,
    "fail_streak": 0,
    "history": [
@@ -8051,6 +8447,12 @@
      "ok": true,
      "ms": 1136,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": true,
+     "ms": 1234,
+     "err": ""
     }
    ],
    "content": "电影 / 电视剧 / 动漫 / 综艺",
@@ -8064,20 +8466,20 @@
    ],
    "listed": true,
    "api": "http://caiji.jjzyapi.com/api.php/provide/vod/",
-   "latency_ms": 808,
-   "fingerprint": "4a08a764faddae9d",
+   "latency_ms": 878,
+   "fingerprint": "e623a724e2404037",
    "search": true,
    "adult": false,
-   "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_ok": "2026-12-14",
+   "last_check": "2026-12-14"
   },
   "okzhibo.live/live/api/live/": {
    "name": "OKZhibo直播API接口，足球 + 篮球，FLV · M3U8接口分享",
    "detail": "https://www.yszzq.com/ziyuan/api/256.html",
    "first_seen": "2026-12-03",
    "ok_count": 0,
-   "fail_count": 11,
-   "fail_streak": 11,
+   "fail_count": 12,
+   "fail_streak": 12,
    "history": [
     {
      "d": "2026-12-03",
@@ -8144,6 +8546,12 @@
      "ok": false,
      "ms": null,
      "err": "blocked/http404"
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "blocked/http404"
     }
    ],
    "content": "体育 / 直播",
@@ -8153,15 +8561,15 @@
    "listed": true,
    "api": "https://api.okzhibo.live/live/api/live/",
    "last_error": "blocked/http404",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14"
   },
   "weimi11.xyz#vod": {
    "name": "维密资源站采集接口，支持苹果海洋飞飞主流程序",
    "detail": "https://www.yszzq.com/ziyuan/api/257.html",
    "first_seen": "2026-12-10",
    "ok_count": 4,
-   "fail_count": 0,
-   "fail_streak": 0,
+   "fail_count": 1,
+   "fail_streak": 1,
    "history": [
     {
      "d": "2026-12-10",
@@ -8186,6 +8594,12 @@
      "ok": true,
      "ms": 736,
      "err": ""
+    },
+    {
+     "d": "2026-12-14",
+     "ok": false,
+     "ms": null,
+     "err": "ReadTimeout"
     }
    ],
    "content": "其他",
@@ -8207,8 +8621,9 @@
    "search": true,
    "adult": true,
    "last_ok": "2026-12-13",
-   "last_check": "2026-12-13"
+   "last_check": "2026-12-14",
+   "last_error": "ReadTimeout"
   }
  },
- "updated": "2026-12-13 17:24 CST"
+ "updated": "2026-12-14 17:48 CST"
 }
